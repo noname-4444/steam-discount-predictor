@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#030616"/>
+      <stop offset="0.55" stop-color="#0a1638"/>
+      <stop offset="1" stop-color="#06111f"/>
+    </linearGradient>
+    <radialGradient id="n1"><stop offset="0" stop-color="#0ea5e9" stop-opacity="0.55"/><stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/></radialGradient>
+    <radialGradient id="n2"><stop offset="0" stop-color="#8b5cf6" stop-opacity="0.55"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="n3"><stop offset="0" stop-color="#ec4899" stop-opacity="0.4"/><stop offset="1" stop-color="#ec4899" stop-opacity="0"/></radialGradient>
+    <radialGradient id="planet" cx="0.5" cy="0.1" r="0.9">
+      <stop offset="0" stop-color="#1e3a5f"/>
+      <stop offset="0.4" stop-color="#0f2138"/>
+      <stop offset="1" stop-color="#050b16"/>
+    </radialGradient>
+    <radialGradient id="atmo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#38bdf8" stop-opacity="0.05"/>
+      <stop offset="0.9" stop-color="#7dd3fc" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#e0f2fe" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7dd3fc" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#7dd3fc" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="stars1" width="120" height="120" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="22" r="1" fill="#e0f2fe" opacity="0.8"/>
+      <circle cx="72" cy="54" r="0.7" fill="#bae6fd" opacity="0.6"/>
+      <circle cx="104" cy="18" r="1.2" fill="#fff" opacity="0.65"/>
+      <circle cx="44" cy="96" r="0.8" fill="#c7d2fe" opacity="0.55"/>
+      <circle cx="96" cy="104" r="0.9" fill="#fbcfe8" opacity="0.4"/>
+    </pattern>
+    <pattern id="stars2" width="230" height="230" patternUnits="userSpaceOnUse">
+      <circle cx="40" cy="50" r="1.6" fill="#fff" opacity="0.85"/>
+      <circle cx="180" cy="120" r="1.3" fill="#bae6fd" opacity="0.7"/>
+      <circle cx="90" cy="190" r="1.4" fill="#fde68a" opacity="0.65"/>
+    </pattern>
+    <radialGradient id="vig" cx="0.5" cy="0.42" r="0.8">
+      <stop offset="0.55" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.6"/>
+    </radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="70"/></filter>
+    <filter id="glow"><feGaussianBlur stdDeviation="26"/></filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#stars1)" opacity="0.75"/>
+  <rect width="1600" height="700" fill="url(#stars2)" opacity="0.9"/>
+
+  <g filter="url(#blur)">
+    <ellipse cx="330" cy="330" rx="420" ry="260" fill="url(#n2)"/>
+    <ellipse cx="1050" cy="240" rx="380" ry="250" fill="url(#n1)"/>
+    <ellipse cx="1400" cy="560" rx="340" ry="260" fill="url(#n3)" opacity="0.8"/>
+    <ellipse cx="700" cy="120" rx="260" ry="150" fill="url(#n1)" opacity="0.5"/>
+  </g>
+
+  <polygon points="110,0 360,0 980,900 660,900" fill="url(#beam)" opacity="0.7"/>
+
+  <!-- планета на горизонте -->
+  <circle cx="820" cy="1290" r="690" fill="url(#planet)"/>
+  <circle cx="820" cy="1290" r="690" fill="url(#atmo)"/>
+  <circle cx="820" cy="1290" r="690" fill="none" stroke="#7dd3fc" stroke-opacity="0.45" stroke-width="3"/>
+  <g filter="url(#glow)" opacity="0.65">
+    <circle cx="820" cy="1290" r="700" fill="none" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="10"/>
+  </g>
+
+  <g>
+    <circle cx="280" cy="180" r="2.2" fill="#fff" opacity="0.9"/>
+    <circle cx="512" cy="330" r="1.8" fill="#bae6fd" opacity="0.8"/>
+    <circle cx="1180" cy="440" r="2" fill="#fde68a" opacity="0.75"/>
+    <circle cx="1430" cy="230" r="1.5" fill="#fff" opacity="0.8"/>
+    <circle cx="680" cy="520" r="1.6" fill="#fbcfe8" opacity="0.65"/>
+  </g>
+
+  <rect width="1600" height="900" fill="url(#vig)"/>
+</svg>

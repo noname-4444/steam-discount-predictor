@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "genres": [
+    {
+      "id": "9",
+      "description": "Racing"
+    },
+    {
+      "id": "28",
+      "description": "Simulation"
+    },
+    {
+      "id": "18",
+      "description": "Sports"
+    },
+    {
+      "id": "2",
+      "description": "Strategy"
+    }
+  ]
+}

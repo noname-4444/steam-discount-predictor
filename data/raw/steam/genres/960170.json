@@ -1,0 +1,17 @@
+{
+  "success": true,
+  "genres": [
+    {
+      "id": "1",
+      "description": "Action"
+    },
+    {
+      "id": "4",
+      "description": "Casual"
+    },
+    {
+      "id": "18",
+      "description": "Sports"
+    }
+  ]
+}

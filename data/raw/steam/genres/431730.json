@@ -1,0 +1,17 @@
+{
+  "success": true,
+  "genres": [
+    {
+      "id": "51",
+      "description": "Animation & Modeling"
+    },
+    {
+      "id": "53",
+      "description": "Design & Illustration"
+    },
+    {
+      "id": "60",
+      "description": "Game Development"
+    }
+  ]
+}

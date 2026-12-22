@@ -1,0 +1,17 @@
+{
+  "success": true,
+  "genres": [
+    {
+      "id": "25",
+      "description": "Adventure"
+    },
+    {
+      "id": "4",
+      "description": "Casual"
+    },
+    {
+      "id": "28",
+      "description": "Simulation"
+    }
+  ]
+}

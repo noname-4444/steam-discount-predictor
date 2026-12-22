@@ -1,0 +1,12 @@
+[client]
+# Скрываем кнопки разработчика (Deploy, Rerun, Clear cache и т.п.),
+# но оставляем меню пользователя со сменой темы.
+toolbarMode = "viewer"
+
+[theme]
+base = "light"
+primaryColor = "#2563EB"
+backgroundColor = "#EEF2F7"
+secondaryBackgroundColor = "#E4EBF5"
+textColor = "#0F172A"
+font = "sans serif"

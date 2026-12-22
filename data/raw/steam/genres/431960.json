@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "genres": [
+    {
+      "id": "4",
+      "description": "Casual"
+    },
+    {
+      "id": "23",
+      "description": "Indie"
+    },
+    {
+      "id": "51",
+      "description": "Animation & Modeling"
+    },
+    {
+      "id": "53",
+      "description": "Design & Illustration"
+    },
+    {
+      "id": "55",
+      "description": "Photo Editing"
+    },
+    {
+      "id": "57",
+      "description": "Utilities"
+    }
+  ]
+}

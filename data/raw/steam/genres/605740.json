@@ -1,0 +1,25 @@
+{
+  "success": true,
+  "genres": [
+    {
+      "id": "1",
+      "description": "Action"
+    },
+    {
+      "id": "23",
+      "description": "Indie"
+    },
+    {
+      "id": "29",
+      "description": "Massively Multiplayer"
+    },
+    {
+      "id": "3",
+      "description": "RPG"
+    },
+    {
+      "id": "28",
+      "description": "Simulation"
+    }
+  ]
+}

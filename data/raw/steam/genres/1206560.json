@@ -1,0 +1,17 @@
+{
+  "success": true,
+  "genres": [
+    {
+      "id": "23",
+      "description": "Indie"
+    },
+    {
+      "id": "28",
+      "description": "Simulation"
+    },
+    {
+      "id": "70",
+      "description": "Early Access"
+    }
+  ]
+}

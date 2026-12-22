@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070b1f"/>
+      <stop offset="0.42" stop-color="#1b1843"/>
+      <stop offset="0.72" stop-color="#4b2a5e"/>
+      <stop offset="0.9" stop-color="#8a4a6b"/>
+      <stop offset="1" stop-color="#c26a5a"/>
+    </linearGradient>
+    <linearGradient id="horizonGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fb923c" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fb923c" stop-opacity="0.35"/>
+    </linearGradient>
+    <radialGradient id="moonGlow"><stop offset="0" stop-color="#e0e7ff" stop-opacity="0.75"/><stop offset="0.4" stop-color="#c4b5fd" stop-opacity="0.25"/><stop offset="1" stop-color="#c4b5fd" stop-opacity="0"/></radialGradient>
+    <radialGradient id="moon" cx="0.38" cy="0.35" r="0.75"><stop offset="0" stop-color="#f8fafc"/><stop offset="0.6" stop-color="#c7d2fe"/><stop offset="1" stop-color="#818cf8"/></radialGradient>
+    <linearGradient id="mist" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c4b5fd" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ddd6fe" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#c4b5fd" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="vig" cx="0.5" cy="0.45" r="0.78">
+      <stop offset="0.55" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.62"/>
+    </radialGradient>
+    <pattern id="stars" width="130" height="130" patternUnits="userSpaceOnUse">
+      <circle cx="18" cy="22" r="1.1" fill="#e0e7ff" opacity="0.75"/>
+      <circle cx="76" cy="48" r="0.8" fill="#fbcfe8" opacity="0.6"/>
+      <circle cx="104" cy="16" r="1.2" fill="#bae6fd" opacity="0.55"/>
+      <circle cx="42" cy="98" r="0.9" fill="#fff7ed" opacity="0.5"/>
+      <circle cx="112" cy="104" r="0.7" fill="#fde68a" opacity="0.5"/>
+    </pattern>
+    <filter id="blurSoft"><feGaussianBlur stdDeviation="18"/></filter>
+    <filter id="blurMist"><feGaussianBlur stdDeviation="28"/></filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <rect width="1600" height="450" fill="url(#stars)" opacity="0.55"/>
+  <rect y="620" width="1600" height="280" fill="url(#horizonGlow)"/>
+
+  <circle cx="1240" cy="190" r="210" fill="url(#moonGlow)"/>
+  <circle cx="1240" cy="190" r="72" fill="url(#moon)"/>
+  <circle cx="1216" cy="172" r="12" fill="#a5b4fc" opacity="0.35"/>
+  <circle cx="1262" cy="222" r="18" fill="#a5b4fc" opacity="0.25"/>
+
+  <!-- дальние горы -->
+  <path d="M0 640 L130 560 L230 600 L360 490 L470 570 L600 470 L730 560 L860 500 L990 575 L1120 480 L1270 570 L1400 520 L1520 585 L1600 545 L1600 900 L0 900 Z" fill="#2a1d4a" opacity="0.75"/>
+
+  <!-- средние горы -->
+  <path d="M0 700 L110 640 L240 690 L390 600 L520 675 L670 585 L810 675 L960 610 L1110 690 L1260 600 L1410 680 L1540 620 L1600 650 L1600 900 L0 900 Z" fill="#1b1640"/>
+
+  <!-- передний план и утёс с башней -->
+  <path d="M0 780 L180 720 L330 770 L500 715 L680 790 L840 740 L1010 800 L1180 735 L1360 790 L1520 740 L1600 765 L1600 900 L0 900 Z" fill="#0d0d24"/>
+  <path d="M1080 735 L1120 700 L1150 690 L1160 610 L1174 610 L1174 690 L1205 700 L1240 735 Z" fill="#090b1f"/>
+  <polygon points="1162,610 1186,610 1174,560" fill="#15102e"/>
+  <rect x="1146" y="600" width="56" height="8" fill="#15102e"/>
+  <rect x="1140" y="652" width="68" height="8" fill="#15102e"/>
+  <rect x="1167" y="626" width="14" height="16" fill="#fbbf24" opacity="0.9"/>
+  <rect x="1167" y="678" width="14" height="18" fill="#fb923c" opacity="0.75"/>
+
+  <g filter="url(#blurMist)" opacity="0.85">
+    <rect x="80" y="690" width="1440" height="70" fill="url(#mist)" rx="35"/>
+    <rect x="-40" y="765" width="1680" height="60" fill="url(#mist)" rx="30"/>
+  </g>
+
+  <g filter="url(#blurSoft)">
+    <circle cx="420" cy="760" r="4" fill="#fb923c" opacity="0.7"/>
+    <circle cx="640" cy="810" r="3" fill="#f59e0b" opacity="0.6"/>
+    <circle cx="860" cy="745" r="3.5" fill="#fdba74" opacity="0.65"/>
+    <circle cx="1300" cy="800" r="4" fill="#fb923c" opacity="0.55"/>
+  </g>
+  <g fill="#fdba74">
+    <circle cx="520" cy="700" r="1.8" opacity="0.8"/>
+    <circle cx="760" cy="650" r="1.5" opacity="0.7"/>
+    <circle cx="940" cy="720" r="2" opacity="0.65"/>
+    <circle cx="1420" cy="680" r="1.6" opacity="0.7"/>
+    <circle cx="280" cy="730" r="1.7" opacity="0.6"/>
+    <circle cx="1560" cy="760" r="1.4" opacity="0.65"/>
+  </g>
+
+  <rect width="1600" height="900" fill="url(#vig)"/>
+</svg>

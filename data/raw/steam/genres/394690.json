@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "genres": [
+    {
+      "id": "1",
+      "description": "Action"
+    },
+    {
+      "id": "25",
+      "description": "Adventure"
+    },
+    {
+      "id": "4",
+      "description": "Casual"
+    },
+    {
+      "id": "23",
+      "description": "Indie"
+    },
+    {
+      "id": "29",
+      "description": "Massively Multiplayer"
+    },
+    {
+      "id": "9",
+      "description": "Racing"
+    }
+  ]
+}

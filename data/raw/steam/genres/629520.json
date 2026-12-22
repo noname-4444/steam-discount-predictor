@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "genres": [
+    {
+      "id": "52",
+      "description": "Audio Production"
+    },
+    {
+      "id": "57",
+      "description": "Utilities"
+    }
+  ]
+}

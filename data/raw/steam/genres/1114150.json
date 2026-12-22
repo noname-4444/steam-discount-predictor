@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "genres": [
+    {
+      "id": "29",
+      "description": "Massively Multiplayer"
+    },
+    {
+      "id": "9",
+      "description": "Racing"
+    },
+    {
+      "id": "28",
+      "description": "Simulation"
+    },
+    {
+      "id": "18",
+      "description": "Sports"
+    }
+  ]
+}

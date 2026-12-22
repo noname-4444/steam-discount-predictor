@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "genres": [
+    {
+      "id": "1",
+      "description": "Action"
+    },
+    {
+      "id": "2",
+      "description": "Strategy"
+    }
+  ]
+}
