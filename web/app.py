@@ -5,8 +5,8 @@
     или scripts\\start_web.bat
 
 Данные берутся из data/processed/ (predictions_today.parquet, similar_games.csv,
-games.csv). predictions_today обновляется скриптом src/predict_today.py;
-similar_games.csv уже готов и лежит в data/processed/.
+games.csv, models/metrics.json). predictions_today обновляется скриптом
+src/predict_today.py; similar_games.csv уже готов и лежит в data/processed/.
 """
 
 from __future__ import annotations
@@ -363,7 +363,8 @@ def load_data(data_stamp: int):
         "boxart_url", "owners",
     ]
     preds = preds.merge(games[info_cols], on="appid", how="left")
-    return preds, similar, metrics
+    threshold = float(metrics["models"]["hgb_binary"].get("tuned_threshold_from_valid", 0.5))
+    return preds, similar, threshold
 
 
 @st.cache_data
@@ -458,24 +459,9 @@ def steam_image(appid: int, kind: str = "header") -> str:
     return f"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/{int(appid)}/header.jpg"
 
 
-def pick_multiclass(metrics: dict) -> str:
-    models = metrics["models"]
-    if "hgb_binary" in models and "hgb_multiclass" in models:
-        return "hgb"
-    if "ordinal_logreg" in models and "multiclass_logreg" in models:
-        if models["ordinal_logreg"]["test"]["f1_macro"] >= models["multiclass_logreg"]["test"]["f1_macro"]:
-            return "ordinal"
-    return "multinomial"
-
-
-preds, similar, metrics = load_data(_data_stamp())
+preds, similar, threshold = load_data(_data_stamp())
 similar = similar_with_prices(similar, preds)
-mc_kind = pick_multiclass(metrics)
-prob_cols = [f"proba_ord_{c}" if mc_kind == "ordinal" else f"proba_class_{c}" for c in CLASSES]
-if mc_kind == "hgb":
-    threshold = float(metrics["models"]["hgb_binary"].get("tuned_threshold_from_valid", 0.5))
-else:
-    threshold = float(metrics["models"]["binary_logreg"].get("tuned_threshold_from_valid", 0.5))
+prob_cols = [f"proba_class_{c}" for c in CLASSES]
 snapshot_date = str(preds["date"].iloc[0]) if len(preds) else "—"
 
 all_names = sorted(preds["name"].dropna().astype(str).unique().tolist())
